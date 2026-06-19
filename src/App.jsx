@@ -31,6 +31,25 @@ function App() {
       </Routes>
 
       <Footer />
+  <a
+    href="https://wa.me/2348059991118"
+    target="_blank"
+    rel="noreferrer"
+    style={{
+      position: "fixed",
+      right: "20px",
+      bottom: "20px",
+      background: "#25D366",
+      color: "white",
+      padding: "15px 20px",
+      borderRadius: "50px",
+      textDecoration: "none",
+      fontWeight: "bold",
+      zIndex: 9999,
+  }}
+>
+  WhatsApp
+</a>
     </BrowserRouter>
   );
 }
