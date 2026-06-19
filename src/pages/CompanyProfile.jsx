@@ -24,7 +24,7 @@ export default function CompanyProfile() {
 
           <p style={{ lineHeight: "1.8" }}>
             GNIT LTD is a multidisciplinary Engineering, Procurement and
-            Construction (EPC) company established in 2019 and headquartered
+            Construction (EPC) company established in 2019 with its headquartered
             in Abuja, Nigeria.
           </p>
 
