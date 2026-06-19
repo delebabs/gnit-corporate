@@ -8,6 +8,7 @@ import CompanyProfile from "./pages/CompanyProfile";
 import BusinessUnits from "./pages/BusinessUnits";
 import Services from "./pages/Services";
 import Industries from "./pages/Industries";
+import SmartCommunities from "./pages/SmartCommunities";
 import Projects from "./pages/Projects";
 import HSE from "./pages/HSE";
 import Careers from "./pages/Careers";
@@ -24,6 +25,7 @@ function App() {
         <Route path="/business-units" element={<BusinessUnits />} />
         <Route path="/services" element={<Services />} />
         <Route path="/industries" element={<Industries />} />
+        <Route path="/smart-communities" element={<SmartCommunities />} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/hse" element={<HSE />} />
         <Route path="/careers" element={<Careers />} />

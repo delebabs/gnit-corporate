@@ -57,8 +57,9 @@ export default function Navbar() {
           <Link className="nav-link" to="/company-profile">Company</Link>
           <Link className="nav-link" to="/business-units">Business Units</Link>
           <Link className="nav-link" to="/services">Services</Link>
-          <Link className="nav-link" to="/industries">Industries</Link>
+          <Link className="nav-link" to="/smart-communities">Smart Communities</Link>
           <Link className="nav-link" to="/projects">Projects</Link>
+          <Link className="nav-link" to="/industries">Industries</Link>
           <Link className="nav-link" to="/hse">HSE</Link>
           <Link className="nav-link" to="/careers">Careers</Link>
           <Link className="nav-link" to="/contact">Contact</Link>
