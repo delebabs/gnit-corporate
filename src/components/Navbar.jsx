@@ -48,8 +48,9 @@ export default function Navbar() {
         <nav
           style={{
             display: "flex",
-            gap: "20px",
+            gap: "12px",
             flexWrap: "wrap",
+            justifyContent: "center"
           }}
         >
           <Link className="nav-link" to="/">Home</Link>
